@@ -1,3 +1,18 @@
-Main
-Support
-Version
+- [Home](https://github.com/cohesity/cohesity-vcd-extension/wiki)
+- [Features](https://github.com/cohesity/cohesity-vcd-extension/wiki/Features)
+- [What's New](https://github.com/cohesity/cohesity-vcd-extension/wiki/What%E2%80%99s-New)
+- [Compatibility Matrix](https://github.com/cohesity/cohesity-vcd-extension/wiki/Compatibility-Matrix)
+- Installation
+    - [Prerequisites](https://github.com/cohesity/cohesity-vcd-extension/wiki/Prerequisites)
+    - [Planning & Preperation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preperation)
+    - [Plugin Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation)
+- [Cluster Endpoint Configuration] (https://github.com/cohesity/cohesity-vcd-extension/wiki/Map-vCD-Cohesity-organizations)
+- Tenant Workflows
+    - [Backup VMs or vApps](https://github.com/cohesity/cohesity-vcd-extension/wiki/Backup-VMs-or-vApps)
+    - [Restore VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Restoring-VMs)
+    - [Restore vApps](https://github.com/cohesity/cohesity-vcd-extension/wiki/Restoring-vApps)
+    - [Recover Files/Folders](https://github.com/cohesity/cohesity-vcd-extension/wiki/Recover-files-or-folders)
+    - [Download Files/Folders](https://github.com/cohesity/cohesity-vcd-extension/wiki/Recover-files-or-folders)
+    - [Monitor Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks)
+- Others
+    - [Discover VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Discover-VMs)
