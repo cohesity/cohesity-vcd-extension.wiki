@@ -19,5 +19,6 @@
     <br/>
     `python deploy.py deploy` 
     <br/>    <br/>
-   To view the Cohesity extension, log in to VCD, click ![hamburger_menu](/images/hamburger_menu.png), the extension will be visible as **Data Protection**.
-   <img src="/images/vcd_extension.png" alt="vcd extension" style="zoom:60%;" />
+   To view the Cohesity extension, log in to VCD, click ![hamburger_menu](images/hamburger_menu.png), the extension will be visible as **Data Protection**.
+    <br/>
+   <img src="images/vcd_extension.png" alt="vcd extension" style="zoom:60%;" />
