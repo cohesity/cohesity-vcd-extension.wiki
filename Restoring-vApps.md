@@ -10,4 +10,4 @@
 6. Under **Restore Properties**, select the snapshot that you want to recover.
 7. Click **Restore**. 
 8. In the **Confirmation** dialog, click **Yes**. 
-   To check the status, in the main dashboard, navigate to **Monitor** to check for the recovery task as described in [Monitor Backup and Restore Tasks](#monitor-backup-and-restore-tasks).
+   To check the status, in the main dashboard, navigate to **Monitor** to check for the recovery task as described in [Monitor Backup and Restore Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks).
