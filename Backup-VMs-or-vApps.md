@@ -2,7 +2,7 @@ To backup a VM using the Cohesity extension for vCD, you must first create a pro
 
 **Prerequisites**
 
-VMs must be discovered and must not be inconsistent. See [Discover VMs](https://docs.google.com/document/d/10h2F448CneMSHYdTdiizdTKkTuCE__rpPqmbQjwv0Ww/edit#heading=h.rzq1skk323sx) for details. 
+VMs must be discovered and must not be inconsistent. See [Discover VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Discover-VMs) for details. 
 
 **To backup a VM:**
 
@@ -10,7 +10,7 @@ VMs must be discovered and must not be inconsistent. See [Discover VMs](https://
 2. Click ![](images/hamburger_menu.png) and navigate to **Data Protection**.
 3. Click **vApps/VMs**.
 4. Verify the status of VMs in the **Protection Status** column. 
-   If any of the VMs that you want to back up are in an **Undiscovered** state, then you must first discover that VM. See [Discover VMs](#discover-vms) for details. 
+   If any of the VMs that you want to back up are in an **Undiscovered** state, then you must first discover that VM. See [Discover VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Discover-VMs) for details. 
 5. If the status of the VM is **Unprotected**, right click on an **unprotected** VM, and click **Auto Protect vApp (to protect the vApp) or Protect VM (to protect individual VM)** .
    If you choose **AutoProtect vApp**, any VM that belongs to that vApp or any new VM created in that vApp will be automatically protected.
 6. In this procedure, we will select **Protect VM**.
