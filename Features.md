@@ -1,4 +1,4 @@
-Some of the plugin features includes,
+The plugin offers the following features
 - Offers simplified backup and data protection as a service.
 - On-demand backups for VMs and vApps.
 - Recover VMs/vApps, files & folders from object snapshots and backed up objects.
