@@ -9,7 +9,7 @@
 7. Enter all the configuration details. 
 8. Enter the user credentials for the VM and choose a snapshot. You can also choose to recover to a new location, in which case the recovery path should be mentioned. 
 9. Click **Restore**.
-   To check the status, navigate to **Monitor** to check for the recovery task as described in [Monitor Backup and Restore Tasks](#monitor-backup-and-restore-tasks). <br/><br/>
+   To check the status, navigate to **Monitor** to check for the recovery task as described in [Monitor Backup and Restore Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks). <br/><br/>
 
 If you have chosen **Browse or Specify Path**, then enter the VM name to search, select the VM, click **Continue**. From the tree structure, browse and select the file that you want to recover, and click **Continue**. Fill in the configuration details and click **Restore**. <br/><br/>
 
