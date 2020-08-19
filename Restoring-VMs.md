@@ -11,4 +11,4 @@
 7. Click **Restore**.
 8. In the **Confirmation** dialog, click **Yes**. 
    A success message is displayed. 
-   To check the status, navigate to **Monitor** to check for the recovery task as described in [Monitor Backup and Restore Tasks](#monitor-backup-and-restore-tasks).
+   To check the status, navigate to **Monitor** to check for the recovery task as described in [Monitor Backup and Restore Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks).
