@@ -19,4 +19,4 @@ VMs must be discovered and must not be inconsistent. See [Discover VMs](https://
    The **Protection Status** will be updated as **Protected** on success. 
    You can also login to the Cohesity cluster at this point to verify if the job was successfully created. 
    OR
-   Verify the status as described in [Monitor Backup and Restore Tasks](#monitor-backup-and-restore-tasks).
+   Verify the status as described in [Monitor Backup and Restore Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks).
