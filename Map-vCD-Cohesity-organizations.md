@@ -17,8 +17,8 @@ Once the Cohesity extension is successfully deployed in VCD, you must configure 
    
 6. In the **Tenant User Credentials** prompt, you can either **Create New Local User** or select an **Existing User**. 
    This tenant user credentials are used to execute all workflows for the tenant. 
-   The tenant user must hold the following Cohesity privileges:
-<br/>
+   The tenant user must hold the following Cohesity privileges:<br/>
+
    **Data Protection Related:**
 
    - View Protection Jobs
