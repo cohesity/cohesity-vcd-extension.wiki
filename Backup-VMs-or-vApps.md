@@ -4,7 +4,7 @@ To backup a VM using the Cohesity extension for vCD, you must first create a pro
 
 VMs must be discovered and must not be inconsistent. See [Discover VMs](https://docs.google.com/document/d/10h2F448CneMSHYdTdiizdTKkTuCE__rpPqmbQjwv0Ww/edit#heading=h.rzq1skk323sx) for details. 
 
-To backup a VM:
+**To backup a VM:**
 
 1. Log into VCD as a tenant user.
 2. Click ![](images/hamburger_menu.png) and navigate to **Data Protection**.
