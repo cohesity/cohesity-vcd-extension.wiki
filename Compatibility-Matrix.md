@@ -1,0 +1,3 @@
+| **vCD Version**                                    | **Cohesity Cluster Version** | **Notes**                                    |
+| ------------------------------------------------------------ | ---------------------------- | -------------------------------------------- |
+| 9.5, 9.7, 10.0, 10.1**<br>* * indicates version with few UI issues. | 6.3 or higher                | Backup and Recovery Workflows are supported. |
