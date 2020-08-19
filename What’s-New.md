@@ -1,5 +1,8 @@
-### July 2020 
-
-| **Release Version** | **Software Updates**                                       | **Document Revision**                    |
-| ------------------- | ---------------------------------------------------------- | ---------------------------------------- |
-| 1.5.2               | This release introduces the backup and recovery workflows. | This is the first draft of the document. |
+| Release Version                                                                  	| Updates                                                                                                           	| Document Revision 	|
+|----------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------	|-------------------	|
+| [v1.5.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.5.2) 	| Includes all default replication and archival targets as per policy during manual backup                          	| Initial Draft     	|
+|                                                                                  	| Rename protection job to protection group.                                                                        	|                   	|
+| [v1.5.0](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.5.0) 	| Support for recovery of virtual machines to alternate locations.                                                  	|                   	|
+|                                                                                  	| Allow users to choose from storage profile rather than the vCenter datastores on recovery to alternate locations. 	|                   	|
+| [v1.4.0](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.4.0) 	| Support for recovering files and folders using VMware Tools or installed Cohesity Agent (Windows/Linux VMs)       	|                   	|
+|                                                                                  	| Fixed compatibility issue with vCD 10.1                                                                           	|                   	|
