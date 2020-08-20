@@ -12,8 +12,8 @@ vCloud Director extension makes cross origin API requests to the Cohesity Cluste
    1.  Run the following command to connect to the cluster: 
        `./iris_cli -server {cohesity_cluster} -username {username} -password {password}` 
    2.  Replace **vcd_hostname** with the hostname of your vCloud Director server in the command below and run it in the shell to enable CORS. 
-      `cluster update-gflag gflag-name="iris_cors_origins" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_CORS"`
-       `cluster update-gflag gflag-name="iris_alllowed_referrer_urls" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_Referer_Url"` 
+      <br/>`cluster update-gflag gflag-name="iris_cors_origins" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_CORS"`
+      <br/><br/>`cluster update-gflag gflag-name="iris_alllowed_referrer_urls" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_Referer_Url"`
    3.  Restart IRIS service as follows:
        `cluster restart service-names=iris` 
    4.  Exit the shell.
