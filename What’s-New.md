@@ -1,5 +1,6 @@
 | Release Version                                                                  	| Updates                                                                                                           	| Document Revision 	|
 |----------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------	|-------------------	|
+| [v1.6.0](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.6.0) 	| Allow tenant users to cross launch to Cohesity UI and access advanced options/workflows.                          	|      	|
 | [v1.5.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.5.2) 	| Includes all default replication and archival targets as per policy during manual backup                          	| Initial Draft     	|
 |                                                                                  	| Rename protection job to protection group.                                                                        	|                   	|
 | [v1.5.0](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.5.0) 	| Support for recovery of virtual machines to alternate locations.                                                  	|                   	|
