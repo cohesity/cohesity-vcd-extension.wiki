@@ -2,7 +2,7 @@
 - [Features](https://github.com/cohesity/cohesity-vcd-extension/wiki/Features)
 - [What's New](https://github.com/cohesity/cohesity-vcd-extension/wiki/What%E2%80%99s-New)
 - [Compatibility Matrix](https://github.com/cohesity/cohesity-vcd-extension/wiki/Compatibility-Matrix)
-- Installation
+- [Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation-&-Upgradation-Steps)
     - [Prerequisites](https://github.com/cohesity/cohesity-vcd-extension/wiki/Prerequisites)
     - [Planning & Preperation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preperation)
     - [Plugin Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation)
