@@ -16,3 +16,4 @@
     - [Monitor Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks)
 - Others
     - [Discover VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Discover-VMs)
+    - [Cross launch to Cohesity](https://github.com/cohesity/cohesity-vcd-extension/wiki/Cross-launch-to-Cohesity-UI)
