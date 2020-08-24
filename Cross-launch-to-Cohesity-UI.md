@@ -1,4 +1,4 @@
-vCD tenant users can now cross launch to Cohesity UI and access advanced workflows which are still not available through the vCD extension. This feature is disabled by default and service providers must enable it through the `Settings` section in the provider view.
+vCD tenant users can now cross launch to Cohesity UI and access advanced workflows which are not yet available through the vCD extension. This feature is disabled by default and service providers must enable it through the `Settings` section in the provider view.
 
 ## Prerequisite
 1. This feature is only supported with vCD extension v1.6.0+ and Cohesity cluster v6.5.1+
