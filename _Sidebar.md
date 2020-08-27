@@ -4,7 +4,7 @@
 - [Compatibility Matrix](https://github.com/cohesity/cohesity-vcd-extension/wiki/Compatibility-Matrix)
 - [Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation-&-Upgradation-Steps)
     - [Prerequisites](https://github.com/cohesity/cohesity-vcd-extension/wiki/Prerequisites)
-    - [Planning & Preperation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preparation)
+    - [Planning & Preparation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preparation)
     - [Plugin Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation)
 - [Cluster Endpoint Configuration](https://github.com/cohesity/cohesity-vcd-extension/wiki/Map-vCD-Cohesity-organizations)
 - Tenant Workflows
