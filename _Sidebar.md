@@ -6,7 +6,7 @@
     - [Prerequisites](https://github.com/cohesity/cohesity-vcd-extension/wiki/Prerequisites)
     - [Planning & Preparation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preparation)
     - [Plugin Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation)
-    - [Upgrading the Plugin] (https://github.com/cohesity/cohesity-vcd-extension/wiki/Upgrade)
+    - [Upgrade] (https://github.com/cohesity/cohesity-vcd-extension/wiki/Upgrade)
 - [Cluster Endpoint Configuration](https://github.com/cohesity/cohesity-vcd-extension/wiki/Map-vCD-Cohesity-organizations)
 - Tenant Workflows
     - [Backup VMs or vApps](https://github.com/cohesity/cohesity-vcd-extension/wiki/Backup-VMs-or-vApps)
