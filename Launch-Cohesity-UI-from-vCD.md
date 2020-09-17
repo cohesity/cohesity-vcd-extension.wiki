@@ -20,8 +20,8 @@ vCD tenant users can now launch Cohesity UI from the vCD extension and access ad
    The **Edit settings modal** page displays.
    
 5. Update the value of the **Cluster Access** field to enable/disable cross launch feature. By default, the value is set to **Disabled**.
-   <br/> Update the value to **All Tenants**, to enable this feature for all your vCD tenants.
-   <br/> Or, Change to **Custom** to enable it for selective tenants.
+   <br/> Update the value as **All Tenants**, to enable this feature for all your vCD tenants, or to **Custom** to enable it for selective tenants.
+ 
 6. Click **Save**. 
  
 
@@ -30,10 +30,10 @@ vCD tenant users can now launch Cohesity UI from the vCD extension and access ad
 1. Login to vCD as a tenant user
 
 2. Click ![](images/hamburger_menu.png), and select **Data Protection.** 
-   The **Dashboard** page displays
+   The **Dashboard** page displays.
 
-3. In the navigation panel on the left, click on the Advanced section to see the Cohesity clusters with which tenants have access
+3. In the navigation pane on the left, expand the **Advanced** option to see the Cohesity clusters with which the tenants have access to.
 
-4. Click on any cluster item to cross launch to the Cohesity cluster
+4. Click on any cluster to cross launch to the Cohesity cluster.
 <br/>
    <img src="images/cluster_redirect.png" style="max-width:200px;" />
