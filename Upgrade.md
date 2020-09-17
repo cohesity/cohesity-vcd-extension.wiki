@@ -1,0 +1,1 @@
+The process to upgrade the vCD extension is similar to the plugin installation. Log in to Github and navigate to the Release section, and check for dataProtection.zip file. Follow the steps as mentioned in [Plugin Installation](#Installation). 
