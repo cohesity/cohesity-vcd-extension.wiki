@@ -21,7 +21,7 @@ Gflag `allow_remote_login` must be set to `true` on the Cohesity cluster
    The **Edit settings modal** page displays.
    
 5. Update the value of the **Cluster Access** field to enable/disable cross launch feature. By default, the value is set to **Disabled**.
-   <br/> Change the value to **All Tenants**, to enable this feature for all your vCD tenants.
+   <br/> Update the value to **All Tenants**, to enable this feature for all your vCD tenants.
    <br/> Or, Change to **Custom** to enable it for selective tenants.
 6. Click **Save**. 
  
