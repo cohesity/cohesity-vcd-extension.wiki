@@ -4,7 +4,7 @@
 - [Compatibility Matrix](https://github.com/cohesity/cohesity-vcd-extension/wiki/Compatibility-Matrix)
 - [Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation-&-Upgradation-Steps)
     - [Prerequisites](https://github.com/cohesity/cohesity-vcd-extension/wiki/Prerequisites)
-    - [Planning & Preperation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preperation)
+    - [Planning & Preparation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preparation)
     - [Plugin Installation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Installation)
 - [Cluster Endpoint Configuration](https://github.com/cohesity/cohesity-vcd-extension/wiki/Map-vCD-Cohesity-organizations)
 - Tenant Workflows
@@ -16,4 +16,4 @@
     - [Monitor Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks)
 - Others
     - [Discover VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Discover-VMs)
-    - [Cross launch to Cohesity](https://github.com/cohesity/cohesity-vcd-extension/wiki/Cross-launch-to-Cohesity-UI)
+    - [Launch Cohesity UI from vCD](https://github.com/cohesity/cohesity-vcd-extension/wiki/Launch-Cohesity-UI-from-vCD)

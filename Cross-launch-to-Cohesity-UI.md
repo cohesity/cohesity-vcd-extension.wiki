@@ -1,10 +1,10 @@
-vCD tenant users can now cross launch to Cohesity UI and access advanced workflows which are not yet available through the vCD extension. This feature is disabled by default and service providers must enable it through the `Settings` section in the provider view.
+vCD tenant users can now launch Cohesity UI from the vCD extension and access advanced workflows that are not currently available in the vCD extension. This feature is disabled by default and service providers must enable it from the `Settings` section in the provider view.
 
 ## Prerequisite
-1. This feature is only supported with vCD extension v1.6.0+ and Cohesity cluster v6.5.1+
-2. Gflag `allow_remote_login` must be set to `true` on the Cohesity cluster
+- This feature is only supported with vCD extension v1.6.0+ and Cohesity cluster v6.5.1+
+Gflag `allow_remote_login` must be set to `true` on the Cohesity cluster
 
-To set the gflag, run the following command in the IRIS cli. Detailed information is available [here](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preperation)<br/>
+- To set the gflag, run the following command in the IRIS cli. Detailed information is available [here](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preperation)<br/>
 `iris_cli cluster update-gflag gflag-name=allow_remote_login gflag-value=true service-name=iris reason="Enable vCD Cross Launch"`
 
 

@@ -1,6 +1,6 @@
 ***To recover a file or folder:***
 
-1. In the vCloud Director, click ![img](images/hamburger_menu.png)and navigate to **Data Protection** > **Restore**.
+1. In the vCloud Director, click ![img](images/hamburger_menu.png) and navigate to **Data Protection** > **Restore**.
 2. Click **Files or Folders**.
 3. Click **Files and Folders** option, search for a specific file, or a partial name, or use a wildcard expression such as * to search.
 4. Select the file and click **Continue**.
