@@ -6,7 +6,7 @@ VMs must be discovered and must not be inconsistent. See [Discover VMs](https://
 
 **To backup a VM:**
 
-1. Log into VCD as a tenant user.
+1. Log into vCD as a tenant user.
 2. Click ![](images/hamburger_menu.png) and navigate to **Data Protection**.
 3. Click **vApps/VMs**.
 4. Verify the status of VMs in the **Protection Status** column. 
