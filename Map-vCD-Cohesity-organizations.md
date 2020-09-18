@@ -1,8 +1,8 @@
-Once the Cohesity extension is successfully deployed in VCD, you must configure the Cohesity cluster in vCD and map the tenants/organizations created in Cohesity cluster with a VCD organization.
+Once the Cohesity extension is successfully deployed in vCD, you must configure the Cohesity cluster in vCD and map the tenants/organizations created in Cohesity cluster with a vCD organization.
 
-**Note**: At least one tenant must be mapped. See [Cohesity VMware VCD Solution Brief](https://www.cohesity.com/resource-assets/solution-brief/Cohesity-VMware-vCD-Solution-Brief.pdf) for details. 
+**Note**: At least one tenant must be mapped. See [Cohesity VMware vCD Solution Brief](https://www.cohesity.com/resource-assets/solution-brief/Cohesity-VMware-vCD-Solution-Brief.pdf) for details. 
 
-1. Log in to VCD provider view with admin credentials.
+1. Log in to vCD provider view with admin credentials.
 
 2. Click ![](images/hamburger_menu.png), and select **Data Protection.** 
    The **Configuration** page displays. 
@@ -13,7 +13,7 @@ Once the Cohesity extension is successfully deployed in VCD, you must configure 
 4. Enter the Cohesity cluster details such as IP address or hostname of the cluster along with SP credentials. 
    The Cohesity tenant is listed in the **Tenants Mapping** section.
    
-5. Select the **VCD Tenant** and the **Cohesity Tenant** and click **Map**. 
+5. Select the **vCD Tenant** and the **Cohesity Tenant** and click **Map**. 
    
 6. In the **Tenant User Credentials** prompt, you can either **Create New Local User** or select an **Existing User**. 
    This tenant user credentials are used to execute all workflows for the tenant. 
