@@ -1,6 +1,6 @@
 # Cohesity Extension for VMware vCloud Director 
 
-Cohesity Extension for VMware vCloud Director enables cloud providers to offer **data protection** as a service in multi-tenant environments. The VCD extension provides a seamless experience by facilitating backup and recovery operations in the same interface. It delivers self-service in a secure manner through role-based access control. Having an integrated data protection service streamlines operations, as well as provides a rich tenant experience.
+Cohesity Extension for VMware vCloud Director enables cloud providers to offer **data protection** as a service in multi-tenant environments. The vCD extension provides a seamless experience by facilitating backup and recovery operations in the same interface. It delivers self-service in a secure manner through role-based access control. Having an integrated data protection service streamlines operations, as well as provides a rich tenant experience.
 
 ## Scope of the Document 
 
