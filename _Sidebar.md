@@ -1,4 +1,4 @@
-- [Home](https://github.com/cohesity/cohesity-vcd-extension/wiki)
+- [Home](https://github.com/cohesity/cohesity-vcd-extension/wiki/Cohesity-Extension-for-VMware-vCloud-Director-User-Guide)
 - [Features](https://github.com/cohesity/cohesity-vcd-extension/wiki/Features)
 - [What's New](https://github.com/cohesity/cohesity-vcd-extension/wiki/What%E2%80%99s-New)
 - [Compatibility Matrix](https://github.com/cohesity/cohesity-vcd-extension/wiki/Compatibility-Matrix)
