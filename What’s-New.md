@@ -1,5 +1,6 @@
 | Release Version                                                                  	| Updates                                                                                                           	| Document Revision 	|
 |----------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------	|-------------------	|
+| [v1.7.5](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.7.5) 	| Support for vCD 10.2	|      	|
 | [v1.7.4](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.7.4) 	| Qualified CS v6.5.x for all available workflows.	|      	|
 | [v1.7.3](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.7.3) 	| Supports recovery of VMs, vApps, files/folder from archive targets	|      	|
 | [v1.7.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.7.2) 	| Qualified CS v6.5.1b for all available workflows.                          	|      	|
