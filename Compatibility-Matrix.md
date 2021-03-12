@@ -1,7 +1,7 @@
 | Plugin Version                                                                   	| vCD Version           	| Cohesity Cluster Version                         	| Note                                                                                       	|
 |----------------------------------------------------------------------------------	|-----------------------	|--------------------------------------------------	|--------------------------------------------------------------------------------------------	|
-| [2.0.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.2) 	| 10.2 	| 6.5.1b (CPD), 6.5.1d (CPD), 6.6	|  |
-| [2.0.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.2) 	| 9.5, 9.7, 10.0, 10.1 	| 6.3.1, 6.4.1, 6.5.1, 6.6	|  |
+| [2.0.3](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.3) 	| 10.2 	| 6.5.1b (CPD), 6.5.1d (CPD), 6.6	|  |
+| [2.0.3](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.3) 	| 9.5, 9.7, 10.0, 10.1 	| 6.3.1, 6.4.1, 6.5.1, 6.6	|  |
 | [1.7.6](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.7.6) 	| 10.2 	| 6.5.1b (CPD), 6.5.1d (CPD) 	| Adding 10.2 VCD support |
 | [1.7.6](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.7.6) 	| 9.5, 9.7, 10.0, 10.1 	| 6.3.1, 6.4.1, 6.5.1 	|  |
 | [1.6.0](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v1.6.0) 	| 9.5, 9.7, 10.0, 10.1* 	| 6.3.1, 6.4.1, 6.5.1 	| Support for tenant users to cross launch to Cohesity cluster is only supported with cluster v6.5.1 and v6.5.1a. |
