@@ -13,6 +13,8 @@
 
 If you have chosen **Browse or Specify Path**, then enter the VM name to search, select the VM, click **Continue**. From the tree structure, browse and select the file that you want to recover, and click **Continue**. Fill in the configuration details and click **Restore**. <br/><br/>
 
-   **Note**: You can also download files locally. Search for the file, click **Continue**, select the snapshot and click **Download Now.** <br/>
+  ## Download files or folders
+
+You can also download files locally. Search for the file, click **Continue**, select the snapshot and click **Download Now.** <br/>
 To download the file, navigate to **Monitor,** select the job, right click and select **Show Details** and click **Download Files**. <br/>
    <img src="images/download.png" style="zoom:60%;" />
