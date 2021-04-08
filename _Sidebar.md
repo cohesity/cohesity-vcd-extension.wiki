@@ -13,7 +13,7 @@
     - [Restore VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Restoring-VMs)
     - [Restore vApps](https://github.com/cohesity/cohesity-vcd-extension/wiki/Restoring-vApps)
     - [Recover Files/Folders](https://github.com/cohesity/cohesity-vcd-extension/wiki/Recover-files-or-folders)
-    - [Download Files/Folders](https://github.com/cohesity/cohesity-vcd-extension/wiki/Recover-files-or-folders)
+    - [Download Files/Folders](https://github.com/cohesity/cohesity-vcd-extension/wiki/Recover-files-or-folders#download-files-or-folders)
     - [Monitor Tasks](https://github.com/cohesity/cohesity-vcd-extension/wiki/Monitor-Backup-and-Restore-Tasks)
 - Others
     - [Discover VMs](https://github.com/cohesity/cohesity-vcd-extension/wiki/Discover-VMs)
