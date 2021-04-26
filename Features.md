@@ -1,7 +1,7 @@
-The plugin offers the following features
-- Offers simplified backup and data protection as a service.
+The vCD plugin offers the following features:
+- Data protection as a service.
 - On-demand backups for VMs and vApps.
-- Recover VMs/vApps, files & folders from object snapshots and backed up objects.
-- Download Files/Folders from backed up objects.
-- Provides dashboard summary of the vCD resources and the associated Cohesity protection status.
-- Monitoring all backup and recovery tasks.
+- Recover VMs, vApps, vApp Templates files & folders from local/archived object snapshots.
+- Download Files/Folders from object snapshots.
+- Dashboard summary of the vCD resources and the associated Cohesity protection status.
+- Monitor all backup and recovery tasks.
