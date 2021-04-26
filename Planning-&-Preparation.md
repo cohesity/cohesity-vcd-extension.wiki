@@ -1,10 +1,10 @@
 ### Enable CORS on the Cohesity Cluster 
 
-vCD extension makes cross origin API requests to the Cohesity Cluster. To enable support for Cross Origin Resource Sharing (CORS) headers on the Cohesity Clusterr, follow these steps:
+vCD extension makes cross origin API requests to the Cohesity Cluster. To enable support for Cross Origin Resource Sharing (CORS) headers on the Cohesity Cluster, follow these steps:
 
 1.  Log in to the Cohesity cluster with valid credentials. 
 2. To enable iris_cli:
-   1. Click  ![](images\1.png)  in the dashboard, and select **Download CLI**. 
+   1. Click ![](images\1.png)  in the dashboard, and select **Download CLI**. 
    2. Download the extension depending on your OS and click **Close**.
 3.  Run the following command to make the iris_cli executable:
     `chmod +x iris_cli` 
@@ -27,8 +27,8 @@ To register vCD as a source, follow these steps:
 
 1. In the Cohesity cluster, navigate to **Data Protection** > **Sources**.
 2. Click plus icon (+) to register a **Hypervisor** source. 
-3. In **Select Hypervisor Source Type**, select *VMware:vCloud Director* from the drop down list.
-4. Configure the IP address or hostname of VCD along with the credentials of VCD instance and click **Connect**.
+3. In **Select Hypervisor Source Type**, select *VMware:vCloud Director* from the drop-down list.
+4. Configure the IP address or hostname of vCD along with the credentials of vCD instance and click **Connect**.
    The vCenters present in the VCD are listed. 
 5. Select the appropriate vCenter, enter credentials and click **Register**. 
    The hypervisor is registered successfully.
@@ -62,7 +62,7 @@ To create a new organization in the Cohesity cluster, follow these steps:
    1. Click **Add Organization**.
    2. Configure the organization details.
    3. Click **Add**. 
-2. Select **Storage Domain** for the organization from the drop down list. 
+2. Select **Storage Domain** for the organization from the drop-down list. 
    You can either select an existing domain from the list or add a new domain. To add a new domain:
    1. Click **Add Storage Domain**. 
    2. Enter a new domain name and click **Show Advanced Settings**.
@@ -75,7 +75,7 @@ To create a new organization in the Cohesity cluster, follow these steps:
       The new user is added successfully.
    3. Click **Assign**. 
 5. Under **Sources**, click **Assign** **Objects** to assign a source to this organization.
-   Select the vCD organisation from the source tree to which this newly created Cohesity tenant should bind and click **Assign**.
+   Select the vCD organization from the source tree to which this newly created Cohesity tenant should bind and click **Assign**.
 6. Click **Assign Policies and Protection Groups** to assign some policies to this organization and click **Assign**. 
 7. Click **Save**.
    An organization/tenant is successfully created. 
