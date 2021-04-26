@@ -1,6 +1,6 @@
 ***To restore a vApp:***
 
-1. In the vCloud Director, click ![](images/hamburger_menu.png) and navigate to **Data Protection** > **Restore**.
+1. In the vCD, click ![](images/hamburger_menu.png) and navigate to **Data Protection** > **Restore**.
 2. Click **vApp**.
 3. You can search for a specific vApp name or use wildcard characters such as * to list all the VMs in the vApp.
 4. Select a specific vApp, and click **Continue**. 
