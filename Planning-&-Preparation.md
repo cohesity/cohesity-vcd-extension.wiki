@@ -14,7 +14,7 @@ vCD extension makes cross origin API requests to the Cohesity Cluster. To enable
    2.  Replace **vcd_hostname** with the hostname of your vCD server: 
       <br/>`cluster update-gflag gflag-name="iris_cors_origins" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_CORS"`
    3.  Run the server in the shell to enable CORS:
-      <br/><br/>`cluster update-gflag gflag-name="iris_alllowed_referrer_urls" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_Referer_Url"`
+      <br/>`cluster update-gflag gflag-name="iris_alllowed_referrer_urls" gflag-value="https://{vcd_hostname}" service-name=iris reason="Enabling_Referer_Url"`
    4.  Restart IRIS service as follows:
        `cluster restart service-names=iris`
    5.  Exit the shell.
