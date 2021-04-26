@@ -1,4 +1,4 @@
-The following sections describe the detailed steps to configure and setup the Cohesity Extension for VMware vCloud Director,
+The following sections describe the detailed steps to configure and setup the Cohesity Extension for vCD,
 
 - [Prerequisites](https://github.com/cohesity/cohesity-vcd-extension/wiki/Prerequisites)
 - [Planning & Preperation](https://github.com/cohesity/cohesity-vcd-extension/wiki/Planning-&-Preperation)
