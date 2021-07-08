@@ -1,5 +1,6 @@
 | Release Version                                                                  	| Updates                                                                                                           	| Document Revision 	|
 |----------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------	|-------------------	|
+| [v2.1.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.1.2) 	| Support for vCD 10.2.2|      	|
 | [v2.0.3](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.3) 	| Ability to perform CRUDs on protection groups	|    |
 |  | Ability to monitor protection runs	|      	|
 |  | Ability to recover VMs as a standalone VM	|      	|
