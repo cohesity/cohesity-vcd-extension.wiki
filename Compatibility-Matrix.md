@@ -1,5 +1,6 @@
 | Plugin Version                                                                   	| vCD Version           	| Cohesity Cluster Version                         	| Note                                                                                       	|
 |----------------------------------------------------------------------------------	|-----------------------	|--------------------------------------------------	|--------------------------------------------------------------------------------------------	|
+| [2.2.0](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.2.0) 	| 10.0, 10.1, 10.2, 10.2.2 	| 6.5.1b (CPD), 6.5.1d (CPD), 6.6.x	|  |
 | [2.1.2](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.1.2) 	| 10.0, 10.1, 10.2, 10.2.2 	| 6.5.1b (CPD), 6.5.1d (CPD), 6.6	|  |
 | [2.0.3](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.3) 	| 10.2, 10.2.2 	| 6.5.1b (CPD), 6.5.1d (CPD), 6.6	|  |
 | [2.0.3](https://github.com/cohesity/cohesity-vcd-extension/releases/tag/v2.0.3) 	| 9.5, 9.7, 10.0, 10.1 	| 6.3.1, 6.4.1, 6.5.1, 6.6	|  |
